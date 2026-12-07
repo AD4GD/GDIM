@@ -1,0 +1,89 @@
+{
+  "@context": {
+    "ObservationCollection": "http://www.w3.org/ns/sosa/ObservationCollection",
+    "Observation": "http://www.w3.org/ns/sosa/Observation",
+    "Sensor": "http://www.w3.org/ns/sosa/Sensor",
+    "FeatureOfInterest": "http://www.w3.org/ns/sosa/FeatureOfInterest",
+    "ObservableProperty": "http://www.w3.org/ns/sosa/ObservableProperty",
+    "Result": "http://www.w3.org/ns/sosa/Result",
+    "Point": "http://www.w3.org/2003/01/geo/wgs84_pos#Point",
+    "Location": "http://purl.org/dc/terms/Location",
+    "Unit": "http://qudt.org/schema/qudt/Unit",
+    "label": "http://www.w3.org/2000/01/rdf-schema#label",
+    "identifier": "http://purl.org/dc/terms/identifier",
+    "numericValue": {
+      "@id": "http://qudt.org/schema/qudt/numericValue",
+      "@type": "http://www.w3.org/2001/XMLSchema#double"
+    },
+    "hasMember": {
+      "@id": "http://www.w3.org/ns/sosa/hasMember",
+      "@type": "@id",
+      "@container": "@set"
+    },
+    "phenomenonTime": {
+      "@id": "http://www.w3.org/ns/sosa/phenomenonTime",
+      "@type": "http://www.w3.org/2001/XMLSchema#dateTime"
+    },
+    "observedProperty": {
+      "@id": "http://www.w3.org/ns/sosa/observedProperty",
+      "@type": "@id"
+    },
+    "madeBySensor": {
+      "@id": "http://www.w3.org/ns/sosa/madeBySensor",
+      "@type": "@id"
+    },
+    "unit": {
+      "@id": "http://qudt.org/schema/qudt/unit",
+      "@type": "@id"
+    },
+    "hasResult": {
+      "@id": "http://www.w3.org/ns/sosa/hasResult",
+      "@type": "@id"
+    },
+    "hasFeatureOfInterest": {
+      "@id": "http://www.w3.org/ns/sosa/hasFeatureOfInterest",
+      "@type": "@id"
+    },
+    "resultTime": {
+      "@id": "http://www.w3.org/ns/sosa/resultTime",
+      "@type": "http://www.w3.org/2001/XMLSchema#dateTime"
+    },
+    "lat": {
+      "@id": "http://www.w3.org/2003/01/geo/wgs84_pos#lat",
+      "@type": "http://www.w3.org/2001/XMLSchema#float"
+    },
+    "long": {
+      "@id": "http://www.w3.org/2003/01/geo/wgs84_pos#long",
+      "@type": "http://www.w3.org/2001/XMLSchema#float"
+    }
+  },
+  "@type": [
+    "ObservationCollection",
+    "Sensor",
+    "ObservableProperty",
+    "Unit"
+  ],
+  "@embed": "@once",
+  "@omitDefault": true,
+  "@requireAll": false,
+  "madeBySensor": {
+    "@embed": "@never"
+  },
+  "hasFeatureOfInterest": {
+    "@embed": "@always"
+  },
+  "hasMember": {
+    "@type": "Observation",
+    "@embed": "@always",
+    "observedProperty": {
+      "@embed": "@never"
+    },
+    "hasResult": {
+      "@type": "Result",
+      "@embed": "@always",
+      "unit": {
+        "@embed": "@never"
+      }
+    }
+  }
+}
