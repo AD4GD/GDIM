@@ -14,37 +14,37 @@
 <https://raw.githubusercontent.com/opengeospatial/NamingAuthority/master/entailed/ebv-iadopt.ttl> a prov:Entity ;
     dcterms:format "text/turtle" ;
     dcterms:hasVersion "git:a9453b97572804acd59708a6bc49b1303e318859",
-        "git:b0d15f095beb94d15919142dfe5c6d3608e25018" ;
-    prov:wasAttributedTo _:N00cfb26336b349079694cebd5e347e69,
-        _:nf0d781a5bbe64c289852d86ef4dc3489b1 ;
+        "git:e5f79d5739213f1ea28aa613b41533c4c47e7ec0" ;
+    prov:wasAttributedTo _:N88cbcbb88d364a139b1d6c3c4573b96b,
+        _:n3c7b8a286d0447b99be5f7521283bb5ab1 ;
     prov:wasGeneratedBy [ a prov:Activity ;
             rdfs:label "Entailment and validation" ;
             rdfs:comment "python ogc.na.update_vocabs rainbow-data/catalog.ttl --batch -w rainbow-data --update --graph-store https://defs-hosted.opengis.net/fuseki-hosted/data" ;
-            prov:endedAtTime "2026-12-26T09:12:09.449186"^^xsd:dateTime ;
-            prov:startedAtTime "2026-12-26T09:11:32.440289"^^xsd:dateTime ;
+            prov:endedAtTime "2027-01-02T09:43:11.998921"^^xsd:dateTime ;
+            prov:startedAtTime "2027-01-02T09:42:18.425128"^^xsd:dateTime ;
             prov:used [ a prov:Entity ;
+                    rdfs:seeAlso <http://defs-dev.opengis.net/ogc-na/scripts/skosbasics.shapes.ttl> ],
+                [ a prov:Entity ;
+                    rdfs:seeAlso <http://www.opengis.net/def/metamodel/profiles/skos_shared?_profile=shacl&_mediatype=text/turtle> ],
+                [ a prov:Entity ;
+                    rdfs:seeAlso <http://defs-dev.opengis.net/ogc-na/scripts/ogc_skos_profile_entailments.ttl> ],
+                [ a prov:Entity ;
                     rdfs:seeAlso <http://defs-dev.opengis.net/ogc-na/definitions/profiles/resources/skos_shared_shacl.ttl> ],
+                [ a prov:Entity ;
+                    dcterms:format "text/turtle" ;
+                    dcterms:hasVersion "git:e5f79d5739213f1ea28aa613b41533c4c47e7ec0" ;
+                    rdfs:seeAlso <https://raw.githubusercontent.com/opengeospatial/NamingAuthority/master/ebv-iadopt.ttl> ],
+                [ a prov:Entity ;
+                    rdfs:seeAlso <http://www.opengis.net/def/metamodel/profiles/skos_shared> ],
                 [ a prov:Entity ;
                     rdfs:seeAlso <http://defs-dev.opengis.net/ogc-na/scripts/ogc_skos_profile.shapes.ttl> ],
                 [ a prov:Entity ;
                     dcterms:format "text/turtle" ;
-                    dcterms:hasVersion "git:b0d15f095beb94d15919142dfe5c6d3608e25018" ;
-                    rdfs:seeAlso <https://raw.githubusercontent.com/opengeospatial/NamingAuthority/master/ebv-iadopt.ttl> ],
-                [ a prov:Entity ;
-                    rdfs:seeAlso <http://defs-dev.opengis.net/ogc-na/scripts/skosbasics.shapes.ttl> ],
-                [ a prov:Entity ;
-                    rdfs:seeAlso <http://www.opengis.net/def/metamodel/profiles/skos_shared> ],
-                [ a prov:Entity ;
-                    rdfs:seeAlso <http://defs-dev.opengis.net/ogc-na/scripts/ogc_skos_profile_entailments.ttl> ],
-                [ a prov:Entity ;
-                    rdfs:seeAlso <http://www.opengis.net/def/metamodel/profiles/skos_shared?_profile=shacl&_mediatype=text/turtle> ],
-                [ a prov:Entity ;
-                    dcterms:format "text/turtle" ;
-                    dcterms:hasVersion "git:b0d15f095beb94d15919142dfe5c6d3608e25018" ;
+                    dcterms:hasVersion "git:e5f79d5739213f1ea28aa613b41533c4c47e7ec0" ;
                     rdfs:seeAlso <https://raw.githubusercontent.com/opengeospatial/NamingAuthority/master/catalog.ttl> ] ;
-            prov:wasAssociatedWith _:N00cfb26336b349079694cebd5e347e69 ;
+            prov:wasAssociatedWith _:N88cbcbb88d364a139b1d6c3c4573b96b ;
             prov:wasInformedBy [ a prov:Activity ;
-                    dcterms:identifier "7354ebe8-c626-4f7f-92ea-c50d856f1798" ] ],
+                    dcterms:identifier "6494ee53-0a3a-4265-96a6-836e00daa160" ] ],
         [ a prov:Activity ;
             rdfs:label "Entailment and validation" ;
             rdfs:comment "python ogc.na.update_vocabs .ogc/catalog.ttl --batch -w . --update --graph-store https://defs-dev.opengis.net/fuseki-hosted/data" ;
@@ -70,7 +70,7 @@
                     dcterms:format "text/turtle" ;
                     dcterms:hasVersion "git:a9453b97572804acd59708a6bc49b1303e318859" ;
                     rdfs:seeAlso <https://raw.githubusercontent.com/opengeospatial/NamingAuthority/master/ebv-iadopt.ttl> ] ;
-            prov:wasAssociatedWith _:nf0d781a5bbe64c289852d86ef4dc3489b1 ;
+            prov:wasAssociatedWith _:n3c7b8a286d0447b99be5f7521283bb5ab1 ;
             prov:wasInformedBy [ dcterms:identifier "10eb4c50-0e21-413f-be6f-45b9526aff68" ] ] .
 
 <http://w3id.org/ad4gd/ev/ebv/> a skos:Collection ;
@@ -8398,14 +8398,14 @@
     skos:prefLabel "Essential Biodiversity Variables - codelist scheme"@en ;
     dcat:theme <http://w3id.org/ad4gd/ev/> .
 
-_:N00cfb26336b349079694cebd5e347e69 a prov:Agent,
+_:N88cbcbb88d364a139b1d6c3c4573b96b a prov:Agent,
         schema:SoftwareApplication ;
     rdfs:label "OGC-NA tools" ;
     dcterms:hasVersion "0.6.3" ;
     rdfs:comment "ogc.na.update_vocabs version 0.6.3" ;
     rdfs:seeAlso <https://github.com/opengeospatial/ogc-na-tools> .
 
-_:nf0d781a5bbe64c289852d86ef4dc3489b1 a prov:Agent,
+_:n3c7b8a286d0447b99be5f7521283bb5ab1 a prov:Agent,
         schema:SoftwareApplication ;
     rdfs:label "OGC-NA tools" ;
     dcterms:hasVersion "0.4" ;
